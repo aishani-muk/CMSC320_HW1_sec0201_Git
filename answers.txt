@@ -5,3 +5,7 @@ Answer: Git is a good framework to use when you're working on a coding project, 
 Q2: What field could data science be applied to? Give an Example.
 
 Answer: Data science can be applied to countless fields, one of which is healthcare. For example, machine learning algorithms can be used to analyze healthcare datasets in order to identify patterns among patients and potentially predict developments in patient care.
+
+Q3: What is the difference between Merging and Rebasing?
+
+Answer: While merging preserves the entire history and context of the repository, rebasing rewrites the history in order to make a more linear chain of commits.
